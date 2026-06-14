@@ -16,7 +16,7 @@ COPY . /app
 # Install pustaka Python langsung di dalam server container
 RUN pip install --no-cache-dir fastapi uvicorn ultralytics opencv-python
 
-# Buka gerbang port 8001 di cloud
+# Buka gerbang port 7860 di cloud
 EXPOSE 7860
 
 # Perintah untuk menghidupkan FastAPI YOLOv26 kamu
